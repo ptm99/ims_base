@@ -1,0 +1,111 @@
+name: ${COMPOSE_PROJECT_NAME:-ims-platform}
+
+services:
+  # ── PostgreSQL + PostGIS + TimescaleDB ────────────────────────
+  db:
+    image: ${POSTGRES_IMG:-timescale/timescaledb-ha}:${POSTGRES_VERSION:-pg18-all}
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - ../sysdata/db:/home/postgres/pgdata/
+      - ../db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-app} -d ${POSTGRES_DB:-app}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # ── GeoServer ─────────────────────────────────────────────────
+  geoserver:
+    image: ${GEOSERVER_IMG:-kartoza/geoserver}:${GEOSERVER_VERSION:-2.28.2}
+    environment:
+      GEOSERVER_ADMIN_USER: ${GEOSERVER_ADMIN_USER}
+      GEOSERVER_ADMIN_PASSWORD: ${GEOSERVER_ADMIN_PASSWORD}
+    ports:
+      - "${GEOSERVER_HTTP_PORT:-8088}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ../sysdata/geoserver:/opt/geoserver/data_dir
+    restart: unless-stopped
+
+  # ── MinIO (S3-compatible object storage) ──────────────────────
+  minio:
+    image: ${MINIO_IMG:-minio/minio}:${MINIO_VERSION:-latest}
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports:
+      - "${MINIO_API_PORT:-9000}:9000"
+      - "${MINIO_CONSOLE_PORT:-9001}:9001"
+    volumes:
+      - ../sysdata/minio:/data
+    restart: unless-stopped
+
+  # ── Node.js API ───────────────────────────────────────────────
+  api:
+    build: ../backend
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      GEOSERVER_BASE_URL: ${GEOSERVER_BASE_URL}
+    ports:
+      - "${API_PORT:-3003}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+      minio:
+        condition: service_started
+    restart: unless-stopped
+
+  # ── Vue 3 Frontend ────────────────────────────────────────────
+  frontend:
+    build:
+      context: ../frontend
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL}
+        VITE_GEOSERVER_WMS_URL: ${VITE_GEOSERVER_WMS_URL}
+    ports:
+      - "${FRONTEND_PORT:-5173}:8080"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  # ── Apache Airflow (ETL orchestration) ────────────────────────
+  airflow:
+    image: ${AIRFLOW_IMG:-apache/airflow}:${AIRFLOW_VERSION:-3.1.7-python3.13}
+    command: standalone
+    environment:
+      AIRFLOW__CORE__EXECUTOR: ${AIRFLOW__CORE__EXECUTOR}
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      AIRFLOW__CORE__LOAD_EXAMPLES: ${AIRFLOW__CORE__LOAD_EXAMPLES}
+      AIRFLOW_CONN_POSTGRES_DEFAULT: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      AIRFLOW_POSTGRES_CONN_ID: ${AIRFLOW_POSTGRES_CONN_ID:-postgres_default}
+      # MinIO credentials for attachment storage
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+      DATASOURCE_CODE: ${DATASOURCE_CODE}
+      DATASOURCE_API_KEY: ${DATASOURCE_API_KEY}
+    ports:
+      - "${AIRFLOW_WEB_PORT:-8081}:8080"
+    volumes:
+      - ../airflow/dags:/opt/airflow/dags
+      - ../sysdata/airflow/logs:/opt/airflow/logs
+      - ../airflow/plugins:/opt/airflow/plugins
+    depends_on:
+      db:
+        condition: service_healthy
+      minio:
+        condition: service_started
+    restart: unless-stopped

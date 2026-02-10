@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose exec:*)",
+      "Bash(findstr:*)",
+      "Bash(docker compose:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "WebFetch(domain:airflow.apache.org)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}

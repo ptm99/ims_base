@@ -1,0 +1,1329 @@
+CONFIG 2026-02-10 09:29:51,518 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 09:29:51,598 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 09:29:51,861 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 09:29:51,874 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 09:29:51,878 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 09:29:52,118 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:29:52,119 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:29:52,121 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:29:52,121 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:29:52,140 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 09:29:52 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 09:29:53 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 09:29:55 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 09:29:55 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:29:55 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:29:55 INFO   [geoserver.config] - Read Catalog in 330.3 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 09:29:56 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 09:29:56 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 09:29:56 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:29:56 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:29:56 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 09:29:56 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 224.4 ms
+10 Feb 09:29:56 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:29:56 CONFIG [gwc.config] - Create configuration file '/opt/geoserver/data_dir/gwc/geowebcache.xml' from template jar:file:/usr/local/tomcat/webapps/geoserver/WEB-INF/lib/gwc-core-1.28.2.jar!/geowebcache_empty.xml
+10 Feb 09:29:56 WARN   [config.XMLConfiguration] - GWC configuration validation error: cvc-elt.1.a: Cannot find the declaration of element 'gwcConfiguration'.
+10 Feb 09:29:56 WARN   [config.XMLConfiguration] - Will try to use configuration anyway. Please check the order of declared elements against the schema.
+10 Feb 09:29:56 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 09:29:56 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 09:29:56 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 09:29:56 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 09:29:56 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 09:29:56 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.663 ms
+10 Feb 09:29:56 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 09:29:56 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 09:29:56 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 09:29:57 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:29:57 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:29:57 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:29:57 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 09:29:57 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 09:29:57 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 09:29:57 INFO   [security.csp] - Creating csp.xml with the default configuration
+10 Feb 09:29:57 INFO   [security.csp] - Creating csp_default.xml with the default configuration
+10 Feb 09:29:57 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 09:29:58 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 09:29:58 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 09:29:59 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 09:29:59 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 09:29:59 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:29:59 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:29:59 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 09:30:02 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:30:02 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 09:30:02 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 09:30:02 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 09:30:02 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 09:30:04 INFO   [geoserver.security] - Strong cryptography is available
+10 Feb 09:30:04 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 09:30:04 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 09:30:04 INFO   [geoserver.security] - Start encrypting configuration passwords using strongPbePasswordEncoder
+10 Feb 09:30:05 INFO   [geoserver.security] - End encrypting configuration passwords
+10 Feb 09:30:05 INFO   [config.XMLConfiguration] - Wrote configuration to /opt/geoserver/data_dir/gwc
+10 Feb 09:31:41 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 09:31:41 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 09:31:41 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.115 ms
+10 Feb 09:31:41 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 09:31:41 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@6704233a[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@52f5f380] rejected from java.util.concurrent.ThreadPoolExecutor@65f61e21[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 09:31:41 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 09:32:40,060 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 09:32:40,142 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 09:32:40,292 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 09:32:40,311 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 09:32:40,317 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 09:32:40,569 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:32:40,570 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:32:40,572 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:32:40,572 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:32:40,590 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 09:32:40 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 09:32:42 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 09:32:43 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 09:32:43 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:32:43 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 09:32:43 INFO   [geoserver.config] - Read Catalog in 101.3 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 09:32:43 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 09:32:43 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 09:32:43 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:32:43 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:32:43 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 09:32:43 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 161.1 ms
+10 Feb 09:32:43 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:32:43 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 09:32:43 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 09:32:43 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 09:32:43 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 09:32:43 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 09:32:43 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 09:32:43 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 09:32:43 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.570 ms
+10 Feb 09:32:43 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 09:32:43 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 09:32:43 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 09:32:44 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:32:44 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:32:44 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:32:44 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 09:32:44 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 09:32:44 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 09:32:44 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 09:32:45 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 09:32:45 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 09:32:46 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 09:32:46 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 09:32:46 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:32:46 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:32:46 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 09:32:49 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:32:49 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 09:32:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 09:32:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 09:32:49 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 09:32:49 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 09:32:49 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 09:34:18 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 09:34:18 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 09:34:18 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.495 ms
+10 Feb 09:34:18 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 09:34:18 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@5f23eda8[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@36a6a93a] rejected from java.util.concurrent.ThreadPoolExecutor@4b880ab4[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 09:34:18 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 09:35:44,978 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 09:35:45,058 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 09:35:45,261 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 09:35:45,282 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 09:35:45,288 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 09:35:45,543 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:35:45,544 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 09:35:45,546 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:35:45,546 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 09:35:45,566 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 09:35:45 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 09:35:47 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 09:35:48 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 09:35:48 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:35:48 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 09:35:48 INFO   [geoserver.config] - Read Catalog in 97.52 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 09:35:48 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 09:35:48 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 09:35:48 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 09:35:48 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 09:35:48 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 09:35:48 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 148.3 ms
+10 Feb 09:35:48 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:35:48 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 09:35:48 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 09:35:48 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 09:35:48 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 09:35:48 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 09:35:48 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 09:35:48 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 09:35:48 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.143 ms
+10 Feb 09:35:48 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 09:35:48 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 09:35:48 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 09:35:49 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:35:49 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 09:35:49 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:35:49 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 09:35:49 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 09:35:49 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 09:35:49 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 09:35:50 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 09:35:50 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 09:35:51 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 09:35:51 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 09:35:51 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:35:51 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 09:35:51 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 09:35:54 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 09:35:54 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 09:35:54 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 09:35:54 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 09:35:54 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 09:35:54 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 09:35:54 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+CONFIG 2026-02-10 11:52:31,033 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 11:52:31,100 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 11:52:31,233 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 11:52:31,245 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 11:52:31,249 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 11:52:31,476 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 11:52:31,477 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 11:52:31,478 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 11:52:31,478 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 11:52:31,493 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 11:52:31 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 11:52:32 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 11:52:33 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 11:52:33 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 11:52:33 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 11:52:33 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 11:52:33 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 11:52:33 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 11:52:33 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 11:52:34 INFO   [geoserver.config] - Read Catalog in 167.9 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 11:52:34 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 11:52:34 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 11:52:34 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 11:52:34 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 11:52:34 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 11:52:34 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 219.8 ms
+10 Feb 11:52:34 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 11:52:34 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 11:52:34 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 11:52:34 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 11:52:34 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 11:52:34 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 11:52:34 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 11:52:34 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 11:52:34 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.642 ms
+10 Feb 11:52:34 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 11:52:34 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 11:52:34 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 11:52:35 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 11:52:35 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 11:52:35 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 11:52:35 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 11:52:35 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 11:52:35 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 11:52:35 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 11:52:36 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 11:52:36 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 11:52:37 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 11:52:37 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 11:52:37 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 11:52:37 WARN   [codec.ImageEncoderImpl] - Preferred SPI not found, using the first available one: com.sun.imageio.plugins.tiff.TIFFImageWriterSpi
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 11:52:37 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 11:52:37 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 11:52:39 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 11:52:39 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 11:52:39 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 11:52:39 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 11:52:39 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 11:52:40 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 11:52:40 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 12:02:18 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:02:18 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:02:18 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.330 ms
+10 Feb 12:02:18 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 12:02:18 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@79f6a88[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@628280bc] rejected from java.util.concurrent.ThreadPoolExecutor@6e28c77a[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 12:02:18 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 12:04:05,163 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 12:04:05,357 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 12:04:05,978 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 12:04:06,015 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 12:04:06,022 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 12:04:06,554 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:04:06,555 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:04:06,557 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:04:06,557 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:04:06,576 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 12:04:06 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 12:04:08 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 12:04:10 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 12:04:10 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:04:10 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:04:10 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 12:04:10 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 12:04:10 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 12:04:10 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 12:04:10 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 12:04:10 INFO   [geoserver.config] - Read Catalog in 357.6 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 12:04:10 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 12:04:11 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 12:04:11 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:04:11 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:04:11 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 12:04:11 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 189.9 ms
+10 Feb 12:04:11 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:04:11 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 12:04:11 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 12:04:11 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 12:04:11 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 12:04:11 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 12:04:11 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:04:11 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:04:11 CONFIG [gwc.layer] - Loaded 0 tile layers in 14.72 ms
+10 Feb 12:04:11 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 12:04:11 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 12:04:11 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 12:04:12 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:04:12 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:04:12 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:04:12 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 12:04:12 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 12:04:12 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 12:04:12 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 12:04:13 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 12:04:13 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 12:04:14 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 12:04:14 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 12:04:14 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:04:14 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:04:15 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 12:04:17 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:04:17 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 12:04:17 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 12:04:17 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 12:04:17 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 12:04:17 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 12:04:17 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 12:11:45 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:11:45 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:11:45 CONFIG [gwc.layer] - Loaded 0 tile layers in 736.8 μs
+10 Feb 12:11:45 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 12:11:45 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@528eca93[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@2ed36542] rejected from java.util.concurrent.ThreadPoolExecutor@762170bb[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 12:11:45 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 12:13:05,138 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 12:13:05,205 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 12:13:05,321 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 12:13:05,336 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 12:13:05,341 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 12:13:05,560 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:13:05,561 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:13:05,563 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:13:05,564 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:13:05,584 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 12:13:05 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 12:13:06 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 12:13:07 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 12:13:07 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:13:07 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:13:07 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 12:13:07 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 12:13:07 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 12:13:07 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 12:13:07 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 12:13:07 INFO   [geoserver.config] - Read Catalog in 98.03 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 12:13:07 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 12:13:08 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 12:13:08 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:13:08 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:13:08 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 12:13:08 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 132.5 ms
+10 Feb 12:13:08 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:13:08 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 12:13:08 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 12:13:08 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 12:13:08 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 12:13:08 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 12:13:08 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:13:08 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:13:08 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.379 ms
+10 Feb 12:13:08 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 12:13:08 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 12:13:08 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 12:13:08 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:13:08 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:13:08 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:13:08 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 12:13:09 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 12:13:09 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 12:13:09 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 12:13:09 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 12:13:09 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 12:13:10 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 12:13:10 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 12:13:10 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:13:11 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:13:11 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 12:13:13 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:13:13 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 12:13:13 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 12:13:13 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 12:13:13 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 12:13:13 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 12:13:13 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 12:38:52 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:38:52 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:38:52 CONFIG [gwc.layer] - Loaded 0 tile layers in 3.156 ms
+10 Feb 12:38:53 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 12:38:53 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@15657a6b[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@63fed29d] rejected from java.util.concurrent.ThreadPoolExecutor@54b96ce9[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 12:38:53 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 12:39:53,375 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 12:39:53,458 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 12:39:53,645 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 12:39:53,663 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 12:39:53,670 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 12:39:54,066 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:39:54,067 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:39:54,069 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:39:54,070 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:39:54,091 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 12:39:54 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 12:39:56 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 12:39:57 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 12:39:57 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:39:57 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 12:39:57 INFO   [geoserver.config] - Read Catalog in 114.4 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 12:39:57 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 12:39:57 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 12:39:57 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:39:57 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:39:57 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 12:39:57 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 188.0 ms
+10 Feb 12:39:57 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:39:57 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 12:39:58 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 12:39:58 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 12:39:58 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 12:39:58 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 12:39:58 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:39:58 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:39:58 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.295 ms
+10 Feb 12:39:58 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 12:39:58 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 12:39:58 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 12:39:58 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:39:58 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:39:58 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:39:58 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 12:39:59 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 12:39:59 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 12:39:59 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 12:40:00 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 12:40:00 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 12:40:01 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 12:40:01 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 12:40:01 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:40:02 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:40:02 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 12:40:05 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:40:05 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 12:40:05 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 12:40:05 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 12:40:05 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 12:40:06 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 12:40:06 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 12:48:19 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:48:19 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:48:19 CONFIG [gwc.layer] - Loaded 0 tile layers in 979.4 μs
+10 Feb 12:48:19 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 12:48:19 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@5a6062b6[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@309216a6] rejected from java.util.concurrent.ThreadPoolExecutor@32614dc9[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 12:48:19 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 12:49:46,969 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 12:49:47,044 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 12:49:47,189 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 12:49:47,205 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 12:49:47,211 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 12:49:47,458 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:49:47,458 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 12:49:47,460 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:49:47,460 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 12:49:47,477 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 12:49:47 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 12:49:48 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 12:49:49 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 12:49:49 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:49:49 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:49:49 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 12:49:49 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 12:49:49 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 12:49:50 INFO   [geoserver.config] - Read Catalog in 122.1 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 12:49:50 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 12:49:50 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 12:49:50 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 12:49:50 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 12:49:50 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 12:49:50 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 144.7 ms
+10 Feb 12:49:50 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:49:50 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 12:49:50 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 12:49:50 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 12:49:50 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 12:49:50 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 12:49:50 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 12:49:50 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 12:49:50 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.844 ms
+10 Feb 12:49:50 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 12:49:50 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 12:49:50 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 12:49:50 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:49:50 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 12:49:51 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:49:51 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 12:49:51 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 12:49:51 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 12:49:51 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 12:49:52 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 12:49:52 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 12:49:52 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 12:49:52 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 12:49:52 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:49:53 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 12:49:53 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 12:49:56 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 12:49:56 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 12:49:56 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 12:49:56 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 12:49:56 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 12:49:57 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 12:49:57 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 13:00:17 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:00:17 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:00:17 CONFIG [gwc.layer] - Loaded 0 tile layers in 804.1 μs
+10 Feb 13:00:18 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 13:00:18 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@70f9ac62[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@2ca01826] rejected from java.util.concurrent.ThreadPoolExecutor@29ae3c[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 13:00:18 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 13:01:39,921 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 13:01:40,004 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 13:01:40,154 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 13:01:40,170 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 13:01:40,174 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 13:01:40,402 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:01:40,403 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:01:40,405 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:01:40,405 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:01:40,425 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 13:01:40 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 13:01:41 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 13:01:43 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 13:01:43 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:01:43 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 13:01:43 INFO   [geoserver.config] - Read Catalog in 107.4 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 13:01:43 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 13:01:43 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 13:01:43 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:01:43 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:01:43 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 13:01:43 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 134.8 ms
+10 Feb 13:01:43 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:01:43 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 13:01:43 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 13:01:43 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 13:01:43 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 13:01:43 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 13:01:43 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:01:43 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:01:43 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.117 ms
+10 Feb 13:01:43 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 13:01:43 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 13:01:43 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 13:01:44 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:01:44 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:01:44 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:01:44 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 13:01:44 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 13:01:44 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 13:01:44 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 13:01:45 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 13:01:45 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 13:01:46 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 13:01:46 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 13:01:46 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 13:01:46 WARN   [codec.ImageEncoderImpl] - Preferred SPI not found, using the first available one: com.sun.imageio.plugins.tiff.TIFFImageWriterSpi
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:01:46 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:01:46 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 13:01:49 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:01:49 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 13:01:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 13:01:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 13:01:49 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 13:01:50 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 13:01:50 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 13:06:07 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:06:07 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:06:07 CONFIG [gwc.layer] - Loaded 0 tile layers in 973.8 μs
+10 Feb 13:06:07 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 13:06:07 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@4849982e[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@35f6a9f8] rejected from java.util.concurrent.ThreadPoolExecutor@1af652d6[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 13:06:07 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 13:08:47,300 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 13:08:47,396 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 13:08:47,524 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 13:08:47,541 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 13:08:47,548 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 13:08:47,805 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:08:47,806 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:08:47,807 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:08:47,808 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:08:47,825 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 13:08:47 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 13:08:49 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 13:08:50 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 13:08:50 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:08:50 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 13:08:50 INFO   [geoserver.config] - Read Catalog in 113.3 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 13:08:50 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 13:08:50 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 13:08:50 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:08:50 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:08:50 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 13:08:50 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 144.3 ms
+10 Feb 13:08:50 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:08:50 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 13:08:50 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 13:08:50 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 13:08:50 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 13:08:50 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 13:08:50 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:08:50 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:08:50 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.426 ms
+10 Feb 13:08:50 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 13:08:50 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 13:08:50 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 13:08:51 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:08:51 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:08:51 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:08:51 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 13:08:51 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 13:08:51 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 13:08:51 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 13:08:52 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 13:08:52 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 13:08:53 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 13:08:53 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 13:08:53 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:08:53 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:08:54 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 13:08:56 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:08:56 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 13:08:56 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 13:08:56 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 13:08:56 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 13:08:56 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 13:08:56 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 13:25:45 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:25:45 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:25:45 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.422 ms
+10 Feb 13:25:45 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 13:25:45 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@528edb51[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@571d87c9] rejected from java.util.concurrent.ThreadPoolExecutor@356bdb87[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 13:25:45 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 13:26:34,475 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 13:26:34,541 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 13:26:34,646 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 13:26:34,658 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 13:26:34,662 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 13:26:34,890 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:26:34,891 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:26:34,893 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:26:34,894 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:26:34,913 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 13:26:34 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 13:26:36 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 13:26:37 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 13:26:37 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:26:37 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 13:26:37 INFO   [geoserver.config] - Read Catalog in 95.13 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 13:26:37 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 13:26:37 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 13:26:37 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:26:37 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:26:37 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 13:26:37 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 131.3 ms
+10 Feb 13:26:37 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:26:37 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 13:26:37 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 13:26:37 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 13:26:37 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 13:26:37 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 13:26:37 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:26:37 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:26:37 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.718 ms
+10 Feb 13:26:37 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 13:26:37 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 13:26:37 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 13:26:38 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:26:38 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:26:38 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:26:38 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 13:26:38 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 13:26:38 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 13:26:38 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 13:26:39 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 13:26:39 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 13:26:40 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 13:26:40 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 13:26:40 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:26:40 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:26:40 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 13:26:43 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:26:43 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 13:26:43 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 13:26:43 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 13:26:43 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 13:26:43 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 13:26:43 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 13:32:31 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:32:31 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:32:31 CONFIG [gwc.layer] - Loaded 0 tile layers in 770.5 μs
+10 Feb 13:32:31 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 13:32:31 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@16a450c6[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@6ca87ce] rejected from java.util.concurrent.ThreadPoolExecutor@3f09247b[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 13:32:31 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 13:33:18,677 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 13:33:18,754 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 13:33:18,868 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 13:33:18,879 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 13:33:18,883 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 13:33:19,085 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:33:19,086 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:33:19,089 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:33:19,089 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:33:19,104 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 13:33:19 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 13:33:20 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 13:33:21 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 13:33:21 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:33:21 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 13:33:21 INFO   [geoserver.config] - Read Catalog in 128.4 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 13:33:21 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 13:33:21 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 13:33:21 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:33:21 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:33:21 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 13:33:21 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 135.8 ms
+10 Feb 13:33:21 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:33:22 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 13:33:22 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 13:33:22 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 13:33:22 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 13:33:22 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 13:33:22 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:33:22 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:33:22 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.918 ms
+10 Feb 13:33:22 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 13:33:22 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 13:33:22 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 13:33:22 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:33:22 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:33:22 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:33:22 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 13:33:22 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 13:33:22 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 13:33:23 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 13:33:23 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 13:33:23 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 13:33:24 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 13:33:24 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 13:33:24 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:33:25 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:33:25 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 13:33:27 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:33:27 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 13:33:27 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 13:33:27 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 13:33:27 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 13:33:28 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 13:33:28 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 13:38:07 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:38:07 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:38:07 CONFIG [gwc.layer] - Loaded 0 tile layers in 998.8 μs
+10 Feb 13:38:07 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 13:38:07 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@4fab9302[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@5916061f] rejected from java.util.concurrent.ThreadPoolExecutor@7bdc2533[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 13:38:07 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 13:39:03,166 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 13:39:03,239 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 13:39:03,375 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 13:39:03,393 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 13:39:03,400 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 13:39:03,651 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:39:03,652 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 13:39:03,654 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:39:03,654 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 13:39:03,676 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 13:39:03 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 13:39:05 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 13:39:06 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 13:39:06 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:39:06 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 13:39:06 INFO   [geoserver.config] - Read Catalog in 90.40 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 13:39:06 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 13:39:06 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 13:39:06 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 13:39:06 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 13:39:06 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 13:39:06 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 129.5 ms
+10 Feb 13:39:06 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:39:06 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 13:39:06 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 13:39:06 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 13:39:06 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 13:39:06 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 13:39:06 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 13:39:06 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 13:39:06 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.718 ms
+10 Feb 13:39:06 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 13:39:06 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 13:39:06 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 13:39:07 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:39:07 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 13:39:07 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:39:07 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 13:39:07 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 13:39:07 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 13:39:07 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 13:39:08 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 13:39:08 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 13:39:08 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 13:39:09 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 13:39:09 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:39:09 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 13:39:09 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 13:39:11 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 13:39:11 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 13:39:11 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 13:39:11 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 13:39:11 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 13:39:12 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 13:39:12 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 14:10:28 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 14:10:28 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 14:10:28 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.704 ms
+10 Feb 14:10:28 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 14:10:28 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@503bff20[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@631f38e6] rejected from java.util.concurrent.ThreadPoolExecutor@1e97e299[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 14:10:28 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
+CONFIG 2026-02-10 14:13:34,497 [main][Log4J2Logger.java:210] : Logging policy: Log4J2
+CONFIG 2026-02-10 14:13:34,630 [main][Log4J2Logger.java:184] : Factory implementations for category GridCoverageFactory:
+  org.geotools.coverage.grid.GridCoverageFactory
+CONFIG 2026-02-10 14:13:34,978 [main][Log4J2Logger.java:184] : Factory implementations for category FilterFactory:
+  org.geotools.filter.FilterFactoryImpl
+CONFIG 2026-02-10 14:13:35,003 [main][Log4J2Logger.java:184] : Factory implementations for category StyleFactory:
+  org.geotools.styling.StyleFactoryImpl
+CONFIG 2026-02-10 14:13:35,009 [main][Log4J2Logger.java:184] : Factory implementations for category FeatureFactory:
+  org.geotools.feature.LenientFeatureFactoryImpl
+  org.geotools.feature.ValidatingFeatureFactoryImpl
+DEBUG 2026-02-10 14:13:35,485 [main][Log4J2Logger.java:215] : Extension lookup 'XStreamPersisterInitializer', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 14:13:35,486 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', prior to bean geoserverExtensions initialisation.
+DEBUG 2026-02-10 14:13:35,488 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionProvider', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 14:13:35,488 [main][Log4J2Logger.java:215] : Extension lookup 'ExtensionFilter', but provided ApplicationContext is unset.
+DEBUG 2026-02-10 14:13:35,543 [main][Log4J2Logger.java:215] : CONFIGURING GEOSERVER LOGGING -------------------------
+10 Feb 14:13:35 CONFIG [geoserver.logging] - Log4j 2 configuration set to DEFAULT_LOGGING.xml
+10 Feb 14:13:37 CONFIG [org.geoserver] - GeoServer configuration lock is enabled
+10 Feb 14:13:39 CONFIG [geoserver.config] - Loading catalog /opt/geoserver/data_dir
+10 Feb 14:13:39 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 14:13:39 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded style generic (parent=global)
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded style line (parent=global)
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded style point (parent=global)
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded style polygon (parent=global)
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded style raster (parent=global)
+10 Feb 14:13:39 INFO   [geoserver.config] - Read Catalog in 106.8 ms: workspaces: 0, namespaces: 0, styles: 5, stores: 0, resources: 0, layers: 0, layer groups: 0.
+10 Feb 14:13:39 CONFIG [config.datadir] - Loading GeoServer config...
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'WMSInfoImpl--37751113:19c46e2d109:-7ffb', enabled
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'WFSInfoImpl--37751113:19c46e2d109:-7ffa', enabled
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'WCSInfoImpl--37751113:19c46e2d109:-7ff9', enabled
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'WMTSInfoImpl--37751113:19c46e2d109:-7ff8', enabled
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'WPSInfoImpl--37751113:19c46e2d109:-7ff7', enabled
+10 Feb 14:13:39 CONFIG [config.datadir] - Loaded service 'csw', enabled
+10 Feb 14:13:39 WARN   [config.datadir] - Configured parallelism is invalid: GEOSERVER_DATA_DIR_LOADER_THREADS=0, using default of 8
+10 Feb 14:13:39 CONFIG [config.datadir] - Catalog and configuration loader uses 8 threads out of 8 available cores.
+10 Feb 14:13:39 CONFIG [config.datadir] - Loading workspace services and settings...
+10 Feb 14:13:39 CONFIG [config.datadir] - GeoServer config (settings and services) loaded in 153.6 ms
+10 Feb 14:13:39 CONFIG [gwc.config] - Will look for 'geowebcache.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 14:13:39 CONFIG [config.XMLConfiguration] - TileLayerConfiguration file validated fine.
+10 Feb 14:13:39 CONFIG [config.XMLConfiguration] - Initializing GridSets from /opt/geoserver/data_dir/gwc
+10 Feb 14:13:39 INFO   [config.XMLConfiguration] - Read GridSet InspireCRS84Quad
+10 Feb 14:13:39 CONFIG [config.XMLConfiguration] - Initializing layers from /opt/geoserver/data_dir/gwc
+10 Feb 14:13:39 CONFIG [gwc.layer] - Initializing GWC configuration based on GeoServer's Catalog
+10 Feb 14:13:39 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 14:13:39 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 14:13:39 CONFIG [gwc.layer] - Loaded 0 tile layers in 2.014 ms
+10 Feb 14:13:39 CONFIG [storage.BlobStoreAggregator] - BlobStoreConfiguration /opt/geoserver/data_dir/gwc contained no blob store infos.
+10 Feb 14:13:39 CONFIG [storage.DefaultStorageFinder] - Found system environment variable GEOWEBCACHE_CACHE_DIR set to /opt/geoserver/data_dir/gwc, using it as the default prefix.
+10 Feb 14:13:39 CONFIG [gwc.config] - Initializing GeoServer specific GWC configuration from gwc-gs.xml
+10 Feb 14:13:40 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 14:13:40 CONFIG [gwc.config] - Will look for 'geowebcache-diskquota-jdbc.xml' in directory '/opt/geoserver/data_dir/gwc'.
+10 Feb 14:13:40 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 14:13:40 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: ows.global=100
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: ows.wms.getmap=10
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: ows.wfs.getfeature.application/msexcel=4
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: user=6
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: ows.gwc=16
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: user.ows.wps.execute=1000/d;30s
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: user.ows.wms.getmap=30/s
+10 Feb 14:13:41 INFO   [flow.config] - Loaded control-flow rule: ip=10
+10 Feb 14:13:41 CONFIG [geoserver.flow] - Control-flow active with 8 flow controllers
+10 Feb 14:13:41 WARN   [turbojpeg.TurboJPEGMapResponse] - The turbo jpeg encoder is available for usage
+10 Feb 14:13:42 CONFIG [geoserver.security] - AuthenticationCache Initialized with 1000 Max Entries, 300 seconds idle time, 600 seconds time to live and 3 concurrency level
+10 Feb 14:13:42 CONFIG [geoserver.security] - AuthenticationCache Eviction Task created to run every 600 seconds
+10 Feb 14:13:43 CONFIG [geowebcache.GeoWebCacheDispatcher] - Invoked setServletPrefix(gwc)
+10 Feb 14:13:43 CONFIG [wms.WMSService] - Will NOT recombine tiles for non-tiling clients.
+10 Feb 14:13:43 CONFIG [wms.WMSService] - Will proxy requests to backend that are not getmap or getcapabilities.
+10 Feb 14:13:43 WARN   [codec.ImageEncoderImpl] - Preferred SPI not found, using the first available one: com.sun.imageio.plugins.tiff.TIFFImageWriterSpi
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 7 bindable processes in GeoServer specific processes
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 89 bindable processes in Deprecated processes
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Blacklisting process vec:GroupCandidateSelection as the input groupingAttributes of type class java.lang.Object cannot be handled
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 31 bindable processes in Vector processes
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Blacklisting process ras:ConvolveCoverage as the input kernel of type class org.eclipse.imagen.KernelImageN cannot be handled
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input zones of type class java.lang.Object cannot be handled
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the input rangeData of type class java.lang.Object cannot be handled
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Blacklisting process ras:RasterZonalStatistics2 as the output zonal statistics of type interface java.util.List cannot be handled
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 18 bindable processes in Raster processes
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 48 bindable processes in Geometry processes
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 1 bindable processes in PolygonLabelProcess
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 14:13:44 CONFIG [geoserver.wps] - Found 1 bindable processes in geo
+10 Feb 14:13:44 INFO   [geoserver.monitor] - Monitor extension enabled
+10 Feb 14:13:49 CONFIG [diskquota.ConfigLoader] - Quota config is: /opt/geoserver/data_dir/gwc/geowebcache-diskquota.xml
+10 Feb 14:13:49 CONFIG [diskquota.DiskQuotaMonitor] - Setting up disk quota periodic enforcement task
+10 Feb 14:13:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers configured with their own quotas. 
+10 Feb 14:13:49 CONFIG [diskquota.DiskQuotaMonitor] - 0 layers attached to global quota 20.0 GB
+10 Feb 14:13:49 CONFIG [diskquota.DiskQuotaMonitor] - Disk quota periodic enforcement task set up every 5 SECONDS
+10 Feb 14:13:49 CONFIG [geoserver.security] - Start reloading user/groups for service named default
+10 Feb 14:13:49 CONFIG [geoserver.security] - Reloading user/groups successful for service named default
+10 Feb 14:30:51 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+10 Feb 14:30:51 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+10 Feb 14:30:51 CONFIG [gwc.layer] - Loaded 0 tile layers in 1.134 ms
+10 Feb 14:30:51 INFO   [jdbc.JDBCQuotaStore] - Closing up the JDBC quota store 
+10 Feb 14:30:51 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@4b55602e[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@8a0acd2] rejected from java.util.concurrent.ThreadPoolExecutor@d503643[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 1]
+10 Feb 14:30:51 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
